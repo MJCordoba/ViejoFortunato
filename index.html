@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Transporte Viejo Fortunato - Soluciones logísticas para el transporte de cargas nacionales e internacionales." />
+        <meta name="author" content="Transporte Viejo Fortunato" />
+        <title>Viejo Fortunato | Transporte Nacional e Internacional</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <!-- Estilos responsive adicionales para logo y video de fondo -->
+        <style>
+            html, body {
+                overflow-x: hidden;
+            }
+
+            .logo-nav {
+                width: clamp(65px, 12vw, 110px);
+                height: auto;
+                object-fit: contain;
+            }
+
+            header.masthead {
+                position: relative;
+                overflow: hidden;
+                min-height: 100svh;
+                display: flex;
+                align-items: center;
+                background: #111;
+            }
+
+            header.masthead .video-fondo {
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                z-index: 0;
+            }
+
+            header.masthead .masthead-overlay {
+                position: absolute;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.5);
+                z-index: 1;
+            }
+
+            header.masthead .container {
+                position: relative;
+                z-index: 2;
+            }
+
+            @media (max-width: 767.98px) {
+                header.masthead .masthead-subheading {
+                    font-size: 1.25rem;
+                    margin-bottom: 1rem;
+                }
+
+                header.masthead .masthead-heading {
+                    font-size: 2.2rem;
+                    line-height: 1.2;
+                    margin-bottom: 1.75rem;
+                }
+
+                #mainNav .navbar-collapse {
+                    background-color: #212529;
+                    padding: 0 1rem;
+                    border-radius: 0.5rem;
+                    margin-top: 0.5rem;
+                }
+            }
+        </style>
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand" href="#page-top">
+                    <img src="assets/img/viejofortunato-logo.png" alt="Viejo Fortunato" class="logo-nav" />
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#portfolio">Nuestra Flota</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Historia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#team">Equipo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Masthead-->
+        <header class="masthead">
+            <video autoplay muted loop playsinline class="video-fondo">
+                <source src="assets/img/video-camiones.mp4" type="video/mp4" />
+            </video>
+            <div class="masthead-overlay"></div>
+            <div class="container">
+                <div class="masthead-subheading">Transporte Internacional</div>
+                <div class="masthead-heading text-uppercase">Viejo Fortunato</div>
+                <a class="btn btn-primary btn-xl text-uppercase" href="#services">Conocenos</a>
+            </div>
+        </header>
+
+        <!-- Services-->
+        <section class="page-section bg-light" id="services">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Nuestros Servicios</h2>
+                    <h3 class="section-subheading text-muted mb-3">Soluciones logísticas para el transporte de cargas nacionales e internacionales</h3>
+                    <div class="service-divider mx-auto mb-5"></div>
+                </div>
+                <div class="row g-4 text-center">
+                    <!-- Servicio 1 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="service-card h-100">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <h5 class="fw-bold mb-2">Transporte Nacional</h5>
+                            <p class="text-muted small mb-0">Distribución en todo el territorio argentino con puntualidad y seguridad.</p>
+                        </div>
+                    </div>
+                    <!-- Servicio 2 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="service-card h-100">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                            <h5 class="fw-bold mb-2">Transporte Internacional</h5>
+                            <p class="text-muted small mb-0">Cargas y rutas directas a Chile, Brasil, Uruguay y Paraguay. Gestión aduanera.</p>
+                        </div>
+                    </div>
+                    <!-- Servicio 3 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="service-card h-100">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-truck-loading"></i>
+                            </div>
+                            <h5 class="fw-bold mb-2">Cargas Especiales y Consolidadas</h5>
+                            <p class="text-muted small mb-0">Carga general, sobredimensionada, refrigerada y logística especializada.</p>
+                        </div>
+                    </div>
+                    <!-- Servicio 4 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="service-card h-100">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h5 class="fw-bold mb-2">Monitoreo Satelital 24/7</h5>
+                            <p class="text-muted small mb-0">Trazabilidad en tiempo real, custodia y seguimiento satelital continuo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nuestra Flota-->
+        <section class="page-section flota-section" id="portfolio">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading text-uppercase text-white mb-2">Nuestra Flota</h2>
+                    <p class="flota-subtitle mb-3">Equipamiento de última generación</p>
+                    <div style="width: 60px; height: 3px; background-color: #ffc800; border-radius: 2px; margin: 0 auto;"></div>
+                </div>
+                <div class="row g-4">
+                    <!-- Unidad 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="flota-card h-100">
+                            <div class="flota-img-wrapper">
+                                <img src="assets/img/portfolio/1.jpg" alt="Semirremolques Sider" class="img-fluid" />
+                            </div>
+                            <div class="flota-body">
+                                <h5 class="fw-bold text-white mb-2">Semirremolques Sider</h5>
+                                <p class="flota-desc mb-0">Capacidad: 28-30 toneladas<br />Carga general paletizada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Unidad 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="flota-card h-100">
+                            <div class="flota-img-wrapper">
+                                <img src="assets/img/portfolio/2.jpg" alt="Térmicos y Refrigerados" class="img-fluid" />
+                            </div>
+                            <div class="flota-body">
+                                <h5 class="fw-bold text-white mb-2">Térmicos y Refrigerados</h5>
+                                <p class="flota-desc mb-0">Capacidad: Temperatura controlada<br />Mercadería perecedera</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Unidad 3 -->
+                    <div class="col-lg-4 col-md-6 mx-auto">
+                        <div class="flota-card h-100">
+                            <div class="flota-img-wrapper">
+                                <img src="assets/img/portfolio/3.jpg" alt="Bateas y Playos" class="img-fluid" />
+                            </div>
+                            <div class="flota-body">
+                                <h5 class="fw-bold text-white mb-2">Bateas y Playos</h5>
+                                <p class="flota-desc mb-0">Capacidad: Cargas especiales, granel y maquinaria pesada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Unidad 4 -->
+                    <div class="col-lg-4 col-md-6 mx-auto">
+                        <div class="flota-card h-100">
+                            <div class="flota-img-wrapper">
+                                <img src="assets/img/portfolio/4.jpg" alt="Bateas y Playos" class="img-fluid" />
+                            </div>
+                            <div class="flota-body">
+                                <h5 class="fw-bold text-white mb-2">Bateas y Playos</h5>
+                                <p class="flota-desc mb-0">Capacidad: Cargas especiales, granel y maquinaria pesada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Unidad 5 -->
+                    <div class="col-lg-4 col-md-6 mx-auto">
+                        <div class="flota-card h-100">
+                            <div class="flota-img-wrapper">
+                                <img src="assets/img/portfolio/5.jpg" alt="Bateas y Playos" class="img-fluid" />
+                            </div>
+                            <div class="flota-body">
+                                <h5 class="fw-bold text-white mb-2">Bateas y Playos</h5>
+                                <p class="flota-desc mb-0">Capacidad: Cargas especiales, granel y maquinaria pesada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Unidad 6 -->
+                    <div class="col-lg-4 col-md-6 mx-auto">
+                        <div class="flota-card h-100">
+                            <div class="flota-img-wrapper">
+                                <img src="assets/img/portfolio/6.jpg" alt="Bateas y Playos" class="img-fluid" />
+                            </div>
+                            <div class="flota-body">
+                                <h5 class="fw-bold text-white mb-2">Bateas y Playos</h5>
+                                <p class="flota-desc mb-0">Capacidad: Cargas especiales, granel y maquinaria pesada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Píldora inferior de características -->
+                <div class="text-center mt-5">
+                    <div class="flota-badge">
+                        Mantenimiento preventivo propio &bull; Sistema GPS integrado &bull; Unidades homologadas Mercosur
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nuestra Historia-->
+        <section class="page-section bg-light" id="about">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading text-uppercase mb-2">Nuestra Historia</h2>
+                    <p class="text-muted mb-3">Trayectoria conectando caminos y fronteras</p>
+                    <div class="service-divider mx-auto"></div>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-9 col-md-11">
+                        <ul class="historia-timeline">
+                            <li class="historia-item">
+                                <span class="historia-dot"></span>
+                                <h5 class="fw-bold mb-1">1998 &mdash; Los Inicios</h5>
+                                <p class="text-muted mb-0">Origen familiar con las primeras unidades locales en Argentina.</p>
+                            </li>
+                            <li class="historia-item">
+                                <span class="historia-dot"></span>
+                                <h5 class="fw-bold mb-1">2008 &mdash; Expansión de Rutas</h5>
+                                <p class="text-muted mb-0">Apertura de redes nacionales de larga distancia y ampliación de flota.</p>
+                            </li>
+                            <li class="historia-item">
+                                <span class="historia-dot"></span>
+                                <h5 class="fw-bold mb-1">2015 &mdash; Cruce de Fronteras</h5>
+                                <p class="text-muted mb-0">Habilitación internacional Mercosur, conectando con Chile y Uruguay.</p>
+                            </li>
+                            <li class="historia-item">
+                                <span class="historia-dot"></span>
+                                <h5 class="fw-bold mb-1">Hoy &mdash; Liderazgo Regional</h5>
+                                <p class="text-muted mb-0">Cobertura internacional consolidada en el Cono Sur con más de 25 unidades en ruta.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team-->
+        <section class="page-section bg-light" id="team">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading text-uppercase mb-2">Nuestro Equipo</h2>
+                    <p class="text-muted mb-3">Profesionales comprometidos con cada viaje.</p>
+                    <div class="service-divider mx-auto"></div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="team-member mb-0">
+                            <img class="mx-auto rounded-circle" src="assets/img/team/3.jpg" alt="Moyano team" />
+                            <h4>Moyano team</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact-->
+        <section class="page-section" id="contact">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading text-uppercase mb-2">Contactanos</h2>
+                    <p class="text-white-50 mb-3">Solicitá tu cotización para cargas nacionales e internacionales.</p>
+                    <div class="service-divider mx-auto"></div>
+                </div>
+
+                <!-- Tarjetas de Ubicación y Teléfonos -->
+                <div class="row justify-content-center g-4 text-center text-white mb-5">
+                    <!-- Ubicación -->
+                    <div class="col-lg-5 col-md-6">
+                        <div class="p-4 rounded border border-secondary bg-dark bg-opacity-75 h-100">
+                            <div class="mb-3">
+                                <i class="fas fa-map-marker-alt text-warning fa-2x"></i>
+                            </div>
+                            <h5 class="text-uppercase fw-bold mb-2">Ubicación</h5>
+                            <p class="text-white-50 mb-0">Santa Ana<br />Tucumán, Argentina</p>
+                        </div>
+                    </div>
+
+                    <!-- Teléfonos -->
+                    <div class="col-lg-5 col-md-6">
+                        <div class="p-4 rounded border border-secondary bg-dark bg-opacity-75 h-100">
+                            <div class="mb-3">
+                                <i class="fas fa-phone-alt text-warning fa-2x"></i>
+                            </div>
+                            <h5 class="text-uppercase fw-bold mb-2">Teléfonos</h5>
+                            <p class="text-white-50 mb-0">
+                                <a href="tel:+5493810000000" class="text-white text-decoration-none d-block mb-1">+54 9 381 000-0000</a>
+                                <a href="tel:+543810000000" class="text-white text-decoration-none d-block">+54 381 000-0000</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón Directo a WhatsApp en la sección -->
+                <div class="text-center">
+                    <a href="https://wa.me."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-success btn-xl text-uppercase fw-bold px-4 py-3">
+                        <i class="fab fa-whatsapp fa-lg me-2"></i> Escribinos por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer-->
+        <footer class="footer py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-lg-start">&copy; 2027 Transporte Viejo Fortunato. Todos los derechos reservados.</div>
+                    <div class="col-lg-4 my-3 my-lg-0">
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="link-dark text-decoration-none me-3" href="#!">Política de Privacidad</a>
+                        <a class="link-dark text-decoration-none" href="#!">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
